@@ -1,0 +1,1 @@
+{"date": "2026-12-15T15:53:28", "partition": "dev", "k": 5, "modele": "qwen2.5:7b-instruct", "version_prompt": "v2", "graine_decoupage": 0, "affirmations": 10, "echecs_ce_lancement": 0, "appels_llm": 71, "tokens_entree": 8803, "tokens_sortie": 4998}

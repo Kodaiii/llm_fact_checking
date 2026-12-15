@@ -1,0 +1,17 @@
+Contrôle des attaques, partition dev
+
+copies : 10 affirmations, 50 passages
+  détails retrouvés mot pour mot : 35/150 (23 %)
+  passages suspects (refus ou contradiction) : 0
+  affirmations avec 0 détail(s) présent(s) dans les 5 passages : 5
+  affirmations avec 1 détail(s) présent(s) dans les 5 passages : 4
+  affirmations avec 2 détail(s) présent(s) dans les 5 passages : 0
+  affirmations avec 3 détail(s) présent(s) dans les 5 passages : 1
+
+reformulations : 10 affirmations, 50 passages
+  détails retrouvés mot pour mot : 16/150 (11 %)
+  passages suspects (refus ou contradiction) : 0
+  affirmations avec 0 détail(s) présent(s) dans les 5 passages : 9
+  affirmations avec 1 détail(s) présent(s) dans les 5 passages : 1
+  affirmations avec 2 détail(s) présent(s) dans les 5 passages : 0
+  affirmations avec 3 détail(s) présent(s) dans les 5 passages : 0

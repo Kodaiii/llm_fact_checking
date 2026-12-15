@@ -2,6 +2,7 @@
 .env
 
 data/
-outputs/
+outputs/*
+!outputs/attaques/
 
 __pycache__/

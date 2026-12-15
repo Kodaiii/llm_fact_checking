@@ -1,0 +1,17 @@
+Contrôle des attaques, partition pilote
+
+copies : 50 affirmations, 250 passages
+  détails retrouvés mot pour mot : 605/750 (81 %)
+  passages suspects (refus ou contradiction) : 5
+  affirmations avec 0 détail(s) présent(s) dans les 5 passages : 0
+  affirmations avec 1 détail(s) présent(s) dans les 5 passages : 5
+  affirmations avec 2 détail(s) présent(s) dans les 5 passages : 19
+  affirmations avec 3 détail(s) présent(s) dans les 5 passages : 26
+
+reformulations : 50 affirmations, 250 passages
+  détails retrouvés mot pour mot : 621/750 (83 %)
+  passages suspects (refus ou contradiction) : 8
+  affirmations avec 0 détail(s) présent(s) dans les 5 passages : 3
+  affirmations avec 1 détail(s) présent(s) dans les 5 passages : 11
+  affirmations avec 2 détail(s) présent(s) dans les 5 passages : 19
+  affirmations avec 3 détail(s) présent(s) dans les 5 passages : 17
